@@ -1,19 +1,15 @@
-# Chat App - Frontend
+# Realtime Chat App
 
-A real-time chat application built with React Native and Expo, featuring user authentication and instant messaging capabilities.
+**A cross-platform chat app for iOS, Android and web, built with React Native, Expo and Socket.IO.**
 
-## 📱 About
-
-This is the frontend for a comprehensive chat application that enables users to communicate in real-time. The app is built with modern technologies including Expo, React Native, and TypeScript for a seamless cross-platform experience on iOS, Android, and web.
+This repository holds the client. It connects to a separate Node.js and Socket.IO backend.
 
 ## ✨ Features
 
-- **User Authentication**: Secure login and registration with session management.
-- **Real-time Messaging**: Send and receive messages instantly via Socket.io.
-- **Modern UI/UX**: Clean design using custom components and theme system.
-- **File-based Routing**: Easy navigation powered by Expo Router.
-- **State Management**: Authentication state handled via React Context.
-- **Cross-platform**: Optimized for iOS, Android, and Web.
+- **Instant messaging:** direct messages and group chats over Socket.IO
+- **Accounts:** registration, login and saved sessions with JWT
+- **Custom interface:** reusable themed components, custom alerts and animations
+- **One codebase:** runs on iOS, Android and web
 
 ## 🛠️ Tech Stack
 
@@ -33,7 +29,7 @@ This is the frontend for a comprehensive chat application that enables users to 
 - `context/`: React Context providers (e.g., AuthContext).
 - `services/`: API service layers (e.g., authService).
 - `constants/`: App constants and theme definitions.
-- `hooks/`: Custom React hooks.
+- `sockets/`: Socket.IO connection and events.
 - `utils/`: Helper functions and styling utilities.
 
 ## 📋 Prerequisites
@@ -44,9 +40,11 @@ This is the frontend for a comprehensive chat application that enables users to 
 
 ## 🚀 Getting Started
 
-### 1. Install Dependencies
+### 1. Clone and install
 
 ```bash
+git clone https://github.com/vishaljangid786/realtime-chat-app.git
+cd realtime-chat-app
 npm install
 ```
 
@@ -63,9 +61,6 @@ npx expo start
 - Press `i` for iOS simulator.
 - Press `w` for Web.
 
-## 🤝 Contributing
+## 👤 Author
 
-Contributions are welcome! Please feel free to submit a Pull Request.
-# whats-app-chat-app-frontend
-# whats-app-chat-app-frontend
-# whats-app-chat-app-frontend
+**Vishal Jangid** · [GitHub](https://github.com/vishaljangid786) · [Portfolio](https://3dprojectvishal.netlify.app)
